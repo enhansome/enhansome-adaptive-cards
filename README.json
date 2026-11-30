@@ -290,8 +290,8 @@
             "id": 66962179,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:22:56Z",
-            "open_issues": 94,
+            "last_commit": "2026-11-29T15:25:10Z",
+            "open_issues": 95,
             "owner": "pnp",
             "repo": "sp-dev-fx-webparts",
             "stars": 2283,
@@ -913,7 +913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:01:42.700Z",
+    "last_updated": "2026-11-30T03:25:13.283Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Adaptive Cards projects.",
