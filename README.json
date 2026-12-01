@@ -290,8 +290,8 @@
             "id": 66962179,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T15:25:10Z",
-            "open_issues": 95,
+            "last_commit": "2026-12-01T03:30:13Z",
+            "open_issues": 98,
             "owner": "pnp",
             "repo": "sp-dev-fx-webparts",
             "stars": 2283,
@@ -586,7 +586,7 @@
             "id": 140580966,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-10-30T22:48:01Z",
+            "last_commit": "2026-11-30T22:19:13Z",
             "open_issues": 8,
             "owner": "EvotecIT",
             "repo": "PSTeams",
@@ -665,7 +665,7 @@
             "id": 406118991,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:08:45Z",
+            "last_commit": "2026-11-30T15:12:37Z",
             "open_issues": 0,
             "owner": "mikesprague",
             "repo": "teams-incoming-webhook-action",
@@ -913,7 +913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:25:13.283Z",
+    "last_updated": "2026-12-01T10:51:33.709Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Adaptive Cards projects.",
