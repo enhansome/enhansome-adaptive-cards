@@ -15,11 +15,11 @@
             "id": 75978731,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-27T07:16:37Z",
-            "open_issues": 905,
+            "last_commit": "2026-12-14T10:04:20Z",
+            "open_issues": 919,
             "owner": "microsoft",
             "repo": "AdaptiveCards",
-            "stars": 1976,
+            "stars": 1977,
             "topics": [
               "adaptive",
               "adaptive-cards",
@@ -53,7 +53,7 @@
             "language": "CSS",
             "license": "CC-BY-4.0",
             "last_commit": "2026-10-28T11:00:12Z",
-            "open_issues": 202,
+            "open_issues": 203,
             "owner": "MicrosoftDocs",
             "repo": "AdaptiveCards",
             "stars": 90,
@@ -290,11 +290,11 @@
             "id": 66962179,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T14:08:09Z",
-            "open_issues": 108,
+            "last_commit": "2026-12-30T02:07:49Z",
+            "open_issues": 77,
             "owner": "pnp",
             "repo": "sp-dev-fx-webparts",
-            "stars": 2283,
+            "stars": 2284,
             "topics": [
               "angularjs",
               "hacktoberfest",
@@ -425,11 +425,11 @@
             "id": 75978731,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-27T07:16:37Z",
-            "open_issues": 905,
+            "last_commit": "2026-12-14T10:04:20Z",
+            "open_issues": 919,
             "owner": "microsoft",
             "repo": "AdaptiveCards",
-            "stars": 1976,
+            "stars": 1977,
             "topics": [
               "adaptive",
               "adaptive-cards",
@@ -466,7 +466,7 @@
             "open_issues": 21,
             "owner": "microsoft",
             "repo": "adaptivecards-templates",
-            "stars": 125,
+            "stars": 124,
             "topics": [
               "adaptivecards"
             ]
@@ -569,7 +569,7 @@
             "open_issues": 39,
             "owner": "drone",
             "repo": "drone-ui",
-            "stars": 518,
+            "stars": 520,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:16.552Z"
@@ -586,11 +586,11 @@
             "id": 140580966,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-30T22:19:13Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-29T10:53:16Z",
+            "open_issues": 9,
             "owner": "EvotecIT",
-            "repo": "PSTeams",
-            "stars": 443,
+            "repo": "MessageX",
+            "stars": 441,
             "topics": [
               "adaptive-cards",
               "hacktoberfest",
@@ -665,7 +665,7 @@
             "id": 406118991,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T15:41:12Z",
+            "last_commit": "2026-12-28T20:44:19Z",
             "open_issues": 0,
             "owner": "mikesprague",
             "repo": "teams-incoming-webhook-action",
@@ -913,7 +913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T17:26:10.291Z",
+    "last_updated": "2026-12-30T04:02:41.602Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Adaptive Cards projects.",
