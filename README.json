@@ -290,8 +290,8 @@
             "id": 66962179,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2027-01-01T01:05:53Z",
-            "open_issues": 88,
+            "last_commit": "2027-01-01T14:49:39Z",
+            "open_issues": 89,
             "owner": "pnp",
             "repo": "sp-dev-fx-webparts",
             "stars": 2284,
@@ -569,7 +569,7 @@
             "open_issues": 39,
             "owner": "drone",
             "repo": "drone-ui",
-            "stars": 520,
+            "stars": 521,
             "topics": []
           },
           "first_seen": "2026-08-28T06:06:16.552Z"
@@ -586,8 +586,8 @@
             "id": 140580966,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-12-31T10:53:11Z",
-            "open_issues": 9,
+            "last_commit": "2027-01-01T08:11:07Z",
+            "open_issues": 8,
             "owner": "EvotecIT",
             "repo": "MessageX",
             "stars": 441,
@@ -913,7 +913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T02:53:47.440Z",
+    "last_updated": "2027-01-02T02:45:11.704Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Adaptive Cards projects.",
